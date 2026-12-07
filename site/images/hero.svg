@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Illustration of fresh bread loaves and a honey jar">
+  <rect width="480" height="360" rx="24" fill="#f6e7cf"/>
+  <rect x="30" y="250" width="420" height="18" rx="9" fill="#8a4a12"/>
+  <!-- Loaf 1 -->
+  <ellipse cx="150" cy="215" rx="110" ry="45" fill="#b5651d"/>
+  <ellipse cx="150" cy="205" rx="100" ry="38" fill="#cf7d2e"/>
+  <path d="M90 190c10-12 20-16 30-16M140 184c10-12 20-16 30-16M190 190c8-10 16-13 24-13" stroke="#f6e7cf" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- Loaf 2 (round) -->
+  <circle cx="300" cy="200" r="52" fill="#b5651d"/>
+  <circle cx="300" cy="194" r="46" fill="#d98a3a"/>
+  <path d="M276 184l48 20M276 204l48-20" stroke="#f6e7cf" stroke-width="5" stroke-linecap="round"/>
+  <!-- Honey jar -->
+  <rect x="368" y="160" width="62" height="88" rx="14" fill="#f2b134"/>
+  <rect x="362" y="148" width="74" height="18" rx="6" fill="#8a4a12"/>
+  <rect x="378" y="190" width="42" height="26" rx="5" fill="#fbf6ee"/>
+  <text x="399" y="208" font-family="Georgia, serif" font-size="12" text-anchor="middle" fill="#8a4a12">H&amp;H</text>
+  <!-- Steam -->
+  <path d="M130 140c-10-15 10-22 0-38M160 135c-10-15 10-22 0-38M300 130c-10-15 10-22 0-38" stroke="#c9a98a" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.7"/>
+</svg>
