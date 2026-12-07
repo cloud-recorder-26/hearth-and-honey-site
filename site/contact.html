@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Hearth &amp; Honey Bakery</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt=""><span>Hearth &amp; Honey</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container contact-grid">
+        <div>
+          <h1>Visit or get in touch</h1>
+          <p><strong>Address</strong><br>12 Mill Lane, Riverside (fictional address)</p>
+          <p><strong>Phone</strong><br>(555) 010-0123</p>
+          <p><strong>Email</strong><br>hello@example.com</p>
+          <h2>Hours</h2>
+          <table class="hours">
+            <tr><td>Tuesday to Friday</td><td>7:00am to 3:00pm</td></tr>
+            <tr><td>Saturday</td><td>7:00am to 2:00pm</td></tr>
+            <tr><td>Sunday</td><td>8:00am to 12:00pm</td></tr>
+            <tr><td>Monday</td><td>Closed</td></tr>
+          </table>
+        </div>
+
+        <div>
+          <h2>Catering and wholesale</h2>
+          <p class="notice">We supply bread to cafés and cater events of up to 150 guests. Tell us what you need and we will reply within two working days.</p>
+          <form onsubmit="event.preventDefault(); alert('Thanks! This demo form does not send messages yet.');">
+            <label for="name">Name</label>
+            <input id="name" name="name" required>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+            <label for="type">Enquiry type</label>
+            <select id="type" name="type">
+              <option>Event catering</option>
+              <option>Wholesale bread</option>
+              <option>Custom cake order</option>
+              <option>Something else</option>
+            </select>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+            <button class="btn" type="submit">Send enquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; 2026 Hearth &amp; Honey Bakery (fictional business for demonstration)</span>
+      <span><a href="index.html">Back to home</a></span>
+    </div>
+  </footer>
+</body>
+</html>
